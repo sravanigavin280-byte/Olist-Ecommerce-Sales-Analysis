@@ -587,7 +587,4 @@ where rank=1
 $$;
 
 
-
 call top_product_eachcategory();
-
-select *from top_product_eachcategory();
